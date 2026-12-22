@@ -1,1 +1,40 @@
 fabric-samples/
+
+# =====================================
+# Node.js / Caliper
+# =====================================
+**/node_modules/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# =====================================
+# Environment and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
+# Fabric generated identities and private keys
+**/organizations/
+**/msp/keystore/
+
+# =====================================
+# Hyperledger Fabric generated files
+# =====================================
+**/channel-artifacts/
+**/system-genesis-block/
+**/*.block
+**/*.tar.gz
+
+# =====================================
+# Caliper generated reports
+# =====================================
+caliper-workspace/report.html
+
+# =====================================
+# Operating system / editor
+# =====================================
+.DS_Store
+Thumbs.db
+.vscode/

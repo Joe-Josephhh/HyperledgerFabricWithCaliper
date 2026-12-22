@@ -1,0 +1,24 @@
+
+test:
+  name: fabric-basic-benchmark
+  description: First Hyperledger Fabric ReadAsset performance test
+
+  workers:
+   
+    number: 2
+
+  rounds:
+    - label: readAsset
+      description: Testing ReadAsset performance
+      txDuration: 10
+
+      rateControl:
+        type: fixed-load
+        opts:
+          transactionLoad: 2
+
+      workload:
+        module: workload/readAsset.js
+        arguments:
+          assets: 10
+          contractId: basic
